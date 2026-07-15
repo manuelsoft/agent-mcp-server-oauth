@@ -1,0 +1,4 @@
+python-dotenv==1.0.1
+requests==2.32.3
+azure-ai-inference==1.0.0b9
+azure-core==1.30.2

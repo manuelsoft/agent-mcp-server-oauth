@@ -1,0 +1,12 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+mcp_test_v1.py
+util-comandos.txt
+
+# Virtual environments
+.venv
